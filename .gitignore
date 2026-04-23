@@ -1,0 +1,6 @@
+# Dados brutos e transformados
+raw/
+curated/
+
+# Arquivo do macOS
+.DS_Store
